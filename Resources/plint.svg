@@ -1,0 +1,40 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1" gradientTransform="rotate(25 0.5 0.5)">
+      <stop offset="0" stop-color="#f7f8fa"/><stop offset="1" stop-color="#dde0e6"/>
+    </linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="0" y2="1" gradientTransform="rotate(25 0.5 0.5)">
+      <stop offset="0" stop-color="#ff8eb8"/><stop offset="1" stop-color="#e85a9b"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="0" y2="1" gradientTransform="rotate(25 0.5 0.5)">
+      <stop offset="0" stop-color="#b685ff"/><stop offset="1" stop-color="#8a5fd6"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1" gradientTransform="rotate(25 0.5 0.5)">
+      <stop offset="0" stop-color="#5b9eff"/><stop offset="1" stop-color="#3672e0"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#shadow)">
+    <rect x="16.52" y="16.52" width="222.97" height="222.97" rx="38" fill="url(#pink)" transform="rotate(-15 128 128)"/>
+    <rect x="16.52" y="16.52" width="222.97" height="222.97" rx="38" fill="url(#purple)"/>
+  
+    <g transform="rotate(15 128 128)">
+      <rect x="16.52" y="16.52" width="222.97" height="222.97" rx="38" fill="url(#blue)"/>
+
+      <g stroke="#fff" stroke-width="1" >
+        <circle cx="44" cy="42" r="6.5" fill="#ff5f57" />
+        <circle cx="63" cy="42" r="6.5" fill="#febc2e"/>
+        <circle cx="82" cy="42" r="6.5" fill="#28c940"/>
+      </g>
+      
+      <rect x="52.6" y="62.35" width="72.8" height="54.6" rx="13" fill="white"/>
+      <polygon points="148.8,63.65 148.8,115.65 195.6,89.65" fill="white" stroke="white" stroke-width="7.8" stroke-linejoin="round"/>
+      <line x1="57.8" y1="162.45" x2="120.2" y2="162.45" stroke="white" stroke-width="10.4" stroke-linecap="round"/>
+      <line x1="89" y1="131.25" x2="89" y2="193.65" stroke="white" stroke-width="10.4" stroke-linecap="round"/>
+      <path d="M 172.2 162.45 L 172.2 131.25 A 31.2 31.2 0 1 0 203.4 162.45 Z" fill="white" stroke="white" stroke-width="6.5" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

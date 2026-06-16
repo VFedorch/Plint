@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Plint",
+      "type": "lldb",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/Plint.app/Contents/MacOS/Plint",
+      "args": [],
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}

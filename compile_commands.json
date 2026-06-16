@@ -1,0 +1,102 @@
+[
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/Browser/BrowserTabs.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/Browser/BrowserTabs.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/Browser/BrowserTabsRowView.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/Browser/BrowserTabsRowView.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/Browser/NewTabFooterView.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/Browser/NewTabFooterView.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/Browser/TabRowView.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/Browser/TabRowView.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/Core/Dock.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/Core/Dock.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/Core/Foundation.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/Core/Foundation.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/Core/Preview.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/Core/Preview.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/Core/SpaceSwitch.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/Core/SpaceSwitch.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/Core/Windows.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/Core/Windows.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/Launcher/AppCatalog.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/Launcher/AppCatalog.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/Launcher/Favorites.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/Launcher/Favorites.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/Launcher/LauncherView.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/Launcher/LauncherView.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/Media/MarqueeLabel.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/Media/MarqueeLabel.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/Media/MediaControlView.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/Media/MediaControlView.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/Media/MediaHelperClient.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/Media/MediaHelperClient.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/Media/MediaRemote.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/Media/MediaRemote.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/SystemMonitor/SystemMetrics.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/SystemMonitor/SystemMetrics.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/SystemMonitor/SystemMonitorView.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/SystemMonitor/SystemMonitorView.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Sources/main.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -ISources -ISources/Core -ISources/Media -ISources/Browser -ISources/Launcher -ISources/SystemMonitor -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Cocoa -framework ApplicationServices -framework ScriptingBridge -framework IOKit -framework CoreWLAN -c Sources/main.m -o /dev/null"
+  },
+  {
+    "directory": "/Users/vfedorch/Personal_Projects/Plint",
+    "file": "Helpers/MediaHelper/helper.m",
+    "command": "clang -fobjc-arc -Wall -Wextra -fmodules -isysroot /Library/Developer/CommandLineTools/SDKs/MacOSX.sdk -framework Foundation -framework AppKit -c Helpers/MediaHelper/helper.m -o /dev/null"
+  }
+]

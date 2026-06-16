@@ -1,0 +1,26 @@
+# Build artifacts
+build/
+*.o
+*.dSYM/
+
+# macOS metadata
+.DS_Store
+._*
+
+# Editor / IDE local state
+*.swp
+*.swo
+.idea/
+.vscode/launch.json.user
+.vscode/settings.json
+.vscode/.ropeproject/
+
+# Generated icon staging (kept temporarily during icns build)
+*.iconset/
+
+# Logs
+*.log
+/tmp/plint.log
+
+# Misc
+.cache/
